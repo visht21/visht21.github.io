@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vishal Tupe — Network & Cloud Security Engineer</title>
+<meta name="description" content="Vishal Tupe — Senior Network & Cloud Security Engineer with 12 years designing and securing high-availability hybrid-cloud and data center environments.">
+<meta property="og:title" content="Vishal Tupe — Senior Network & Cloud Security Engineer">
+<meta property="og:description" content="Firewalls, SASE / Zero Trust, application delivery and AI-assisted SecOps for global enterprises.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23b3261e'/><text x='50%' y='54%' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='700' font-size='28' fill='white'>VT</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fbfaf8; --surface:#ffffff; --ink:#1b1b1b; --muted:#5f5f5f; --line:#e4e1dc;
+  --accent:#b3261e; --accent-soft:#fbeae8; --chip:#f2efea;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  --sans:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#121212; --surface:#1a1a1a; --ink:#ececec; --muted:#a3a3a3; --line:#2c2c2c;
+    --accent:#ff6b5e; --accent-soft:#2a1715; --chip:#232323;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#121212; --surface:#1a1a1a; --ink:#ececec; --muted:#a3a3a3; --line:#2c2c2c;
+  --accent:#ff6b5e; --accent-soft:#2a1715; --chip:#232323;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+
+/* nav */
+header.nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+.brand{font-weight:800;letter-spacing:-.02em;color:var(--ink)}
+.brand span{color:var(--accent)}
+.nav nav{display:flex;gap:22px;align-items:center}
+.nav nav a{color:var(--muted);font-size:.92rem;font-weight:500}
+.nav nav a:hover{color:var(--ink);text-decoration:none}
+.theme-btn{background:none;border:1px solid var(--line);color:var(--ink);border-radius:8px;width:34px;height:34px;cursor:pointer;font-size:15px}
+
+/* hero */
+.hero{padding:96px 0 56px}
+.eyebrow{font-family:var(--mono);font-size:.82rem;color:var(--accent);letter-spacing:.04em}
+.hero h1{font-size:clamp(2.6rem,7vw,4.8rem);line-height:1;margin:14px 0 18px;letter-spacing:-.035em;font-weight:800}
+.hero .role{font-size:clamp(1.05rem,2.2vw,1.35rem);font-weight:600;color:var(--accent);text-transform:uppercase;letter-spacing:.06em;margin:0 0 22px}
+.hero p.lede{font-size:1.12rem;color:var(--muted);max-width:720px;margin:0 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:10px;font-weight:600;font-size:.95rem;border:1px solid var(--line);color:var(--ink);background:var(--surface)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn:hover{text-decoration:none;transform:translateY(-1px)}
+.meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:28px;color:var(--muted);font-size:.92rem}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:24px}
+.stat{padding:28px 20px;border-left:1px solid var(--line)}
+.stat:first-child{border-left:none;padding-left:0}
+.stat b{display:block;font-size:2.4rem;font-weight:800;color:var(--accent);letter-spacing:-.03em;line-height:1.1}
+.stat small{display:block;margin-top:6px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;font-size:.74rem}
+
+/* sections */
+section{padding:64px 0}
+.sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:32px}
+.sec-head .num{font-family:var(--mono);color:var(--accent);font-size:.85rem}
+.sec-head h2{margin:0;font-size:1.7rem;letter-spacing:-.02em}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.skill{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px}
+.skill h3{margin:0 0 12px;font-size:1.02rem}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-family:var(--mono);font-size:.76rem;background:var(--chip);color:var(--ink);padding:4px 9px;border-radius:6px}
+
+/* timeline */
+.job{display:grid;grid-template-columns:200px 1fr;gap:32px;padding:32px 0;border-top:1px solid var(--line)}
+.job:first-of-type{border-top:none;padding-top:0}
+.when{font-family:var(--mono);font-size:.85rem;color:var(--muted)}
+.when .now{display:inline-block;margin-top:8px;background:var(--accent-soft);color:var(--accent);padding:2px 8px;border-radius:6px;font-size:.74rem}
+.job h3{margin:0;font-size:1.25rem;letter-spacing:-.01em}
+.job .title{color:var(--accent);font-weight:600;margin:2px 0 12px}
+.job ul{margin:14px 0 0;padding-left:18px}
+.job li{margin:8px 0}
+.job li::marker{color:var(--accent)}
+.env{margin-top:6px}
+.badge{display:inline-flex;align-items:center;gap:6px;margin-top:14px;font-size:.85rem;font-weight:600;color:var(--accent);background:var(--accent-soft);padding:6px 12px;border-radius:8px}
+
+/* education */
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.edu .card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px}
+.edu h3{margin:0 0 6px;font-size:1rem}
+.edu p{margin:0;color:var(--muted);font-size:.93rem}
+
+/* contact */
+.contact{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:48px;text-align:center}
+.contact h2{font-size:clamp(1.6rem,4vw,2.3rem);margin:0 0 10px;letter-spacing:-.02em}
+.contact p{color:var(--muted);margin:0 auto 26px;max-width:560px}
+footer{padding:36px 0 48px;color:var(--muted);font-size:.85rem;text-align:center}
+
+@media (max-width:760px){
+  .nav nav a{display:none}
+  .hero{padding:56px 0 36px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .stat{padding:20px 14px}
+  .stat:nth-child(odd){border-left:none;padding-left:0}
+  .stat:nth-child(n+3){border-top:1px solid var(--line)}
+  .stat b{font-size:1.9rem}
+  .job{grid-template-columns:1fr;gap:10px}
+  .wrap{padding:0 16px}
+  .contact{padding:32px 20px}
+  section{padding:48px 0}
+}
+@media print{header.nav,.theme-btn,.cta{display:none}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">Vishal<span>.</span>Tupe</a>
+    <nav>
+      <a href="#skills">Expertise</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+      <button class="theme-btn" id="themeBtn" aria-label="Toggle dark mode">◐</button>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap">
+    <div class="hero">
+      <div class="eyebrow">// 12 years securing enterprise networks</div>
+      <h1>Vishal Tupe</h1>
+      <p class="role">Senior Network &amp; Cloud Security Engineer</p>
+      <p class="lede">I design, secure and operate high-availability (99.9%+) hybrid-cloud and data center environments for global enterprises, including a Tier-1 investment bank. I own the full arc, from pre-sales architecture and RFP defence through build, hardening and 24×7 operations. Along the way I use AI-assisted SecOps automation to cut risk, cost and resolution time at scale.</p>
+      <div class="cta">
+        <a class="btn primary" href="mailto:vishaltupe21@gmail.com">✉ Get in touch</a>
+        <a class="btn" href="#experience">View experience →</a>
+      </div>
+      <div class="meta">
+        <span>📍 Hinjewadi, Pune, India</span>
+        <span>🛡 Palo Alto · Cisco · Check Point · FortiGate · F5 · Zscaler</span>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><b>8</b><small>Global data centers secured</small></div>
+      <div class="stat"><b>500+</b><small>Firewall estate hardened</small></div>
+      <div class="stat"><b>62%</b><small>Faster incident resolution</small></div>
+      <div class="stat"><b>3,000+</b><small>Users moved to SASE</small></div>
+    </div>
+  </div>
+
+  <section id="skills">
+    <div class="wrap">
+      <div class="sec-head"><span class="num">01</span><h2>Technical expertise</h2></div>
+      <div class="skills">
+        <div class="skill"><h3>Firewall &amp; Security</h3><div class="chips"><span class="chip">Palo Alto NGFW</span><span class="chip">Panorama</span><span class="chip">Cisco FTD / FMC / ASA</span><span class="chip">Check Point R80+</span><span class="chip">FortiGate</span><span class="chip">IPS/IDS</span><span class="chip">Malware protection</span></div></div>
+        <div class="skill"><h3>SASE &amp; Zero Trust</h3><div class="chips"><span class="chip">Zscaler</span><span class="chip">Cisco Umbrella</span><span class="chip">Zero Trust architecture</span><span class="chip">SASE design &amp; migration</span></div></div>
+        <div class="skill"><h3>Application Delivery</h3><div class="chips"><span class="chip">F5 BIG-IP LTM</span><span class="chip">GTM / GSLB</span><span class="chip">APM</span><span class="chip">iRules</span><span class="chip">Citrix ADC</span><span class="chip">HAProxy</span><span class="chip">NGINX</span></div></div>
+        <div class="skill"><h3>Cloud &amp; Automation</h3><div class="chips"><span class="chip">AWS</span><span class="chip">VMware</span><span class="chip">Python</span><span class="chip">Ansible</span><span class="chip">Terraform</span><span class="chip">n8n</span></div></div>
+        <div class="skill"><h3>SecOps</h3><div class="chips"><span class="chip">IBM QRadar</span><span class="chip">Splunk</span><span class="chip">AI-assisted SecOps</span><span class="chip">Incident response &amp; RCA</span><span class="chip">TACACS+</span><span class="chip">RADIUS</span><span class="chip">MFA</span></div></div>
+        <div class="skill"><h3>Networking</h3><div class="chips"><span class="chip">MPLS</span><span class="chip">BGP</span><span class="chip">OSPF</span><span class="chip">VLANs</span><span class="chip">STP</span><span class="chip">SD-WAN</span><span class="chip">IPsec &amp; SSL/TLS VPN</span></div></div>
+        <div class="skill"><h3>Observability &amp; ITSM</h3><div class="chips"><span class="chip">SolarWinds</span><span class="chip">Netcool</span><span class="chip">Wireshark</span><span class="chip">ServiceNow</span><span class="chip">ITIL</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <div class="sec-head"><span class="num">02</span><h2>Experience</h2></div>
+
+      <article class="job">
+        <div class="when">Oct 2022 — Present<br><span class="now">Current</span></div>
+        <div>
+          <h3>Capgemini Technology Services India Ltd.</h3>
+          <div class="title">Senior Security Technical Lead &amp; Pre-Sales Solution Architect</div>
+          <div class="chips env"><span class="chip">Cisco FTD/FMC/ASA</span><span class="chip">Palo Alto</span><span class="chip">Check Point</span><span class="chip">FortiGate</span><span class="chip">F5 BIG-IP</span><span class="chip">Cisco Security Cloud Control</span><span class="chip">AWS</span><span class="chip">VMware</span><span class="chip">Zscaler</span><span class="chip">Cisco Umbrella</span><span class="chip">ServiceNow</span><span class="chip">Terraform</span><span class="chip">Python</span></div>
+          <ul>
+            <li>Architected a redundant, high-availability security fabric across <strong>8 global data centers</strong> with 99.9% uptime, using active/passive HA clusters (Palo Alto, Cisco FTD) that fail over in under 30 seconds.</li>
+            <li>Cut policy deployment time by <strong>45%</strong> with a hybrid-cloud security solution (Cisco Security Cloud Control, Zero Trust) that connects AWS and on-premises environments through automated policy orchestration.</li>
+            <li>Improved application response times by <strong>35%</strong> and kept 99.9% availability for 40+ business-critical apps using F5 BIG-IP (LTM/GTM) with custom iRules.</li>
+            <li>Led a SASE transformation for <strong>1,000+ remote users</strong>, replacing legacy VPNs with Cisco Umbrella (SWG, cloud-delivered firewall) at 99.5% service availability.</li>
+            <li>Cut L2 SOC manual threat-investigation effort by <strong>40%</strong> with an AI-driven SecOps workflow (Python, Cisco AI) for automated anomaly detection and threat hunting.</li>
+            <li>Brought MTTR for security incidents down from 4 hours to 90 minutes (<strong>62.5%</strong>) through ITIL-aligned change and incident management, with a 98% first-pass success rate across 200+ annual changes.</li>
+            <li>Remediated 40% of critical vulnerabilities across a <strong>500+ device</strong> multi-vendor firewall estate through a hardening program and systematic policy audit.</li>
+            <li>Acted as pre-sales solution architect for <strong>15+ enterprise accounts</strong>, including a Tier-1 global investment bank. Produced reference designs, bills of material and licensing models, and contributed to 30% client retention and ARR expansion.</li>
+            <li>Wrote technical responses for enterprise RFPs/RFIs, led competitive positioning, and turned customer requirements into scoped architectures with TCO and migration comparisons.</li>
+            <li>Ran customer PoCs and demo environments (NGFW, SASE, ADC) from defining success criteria to the validation report, turning evaluations into signed engagements.</li>
+            <li>Delivered <strong>25+</strong> adoption strategies and architecture workshops on Cisco Security Cloud Control, FTD and FMC, and fed field insights back to Cisco product engineering.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="job">
+        <div class="when">Jul 2019 — Oct 2022</div>
+        <div>
+          <h3>NICE Interactive Solutions India Pvt. Ltd.</h3>
+          <div class="title">Network &amp; Security Engineer</div>
+          <div class="chips env"><span class="chip">Palo Alto</span><span class="chip">Check Point</span><span class="chip">Cisco Umbrella</span><span class="chip">VMware</span><span class="chip">AWS</span><span class="chip">SolarWinds</span><span class="chip">ServiceNow</span><span class="chip">IDS/IPS</span><span class="chip">SIEM</span></div>
+          <ul>
+            <li>Led a SASE migration for <strong>2,000 users</strong>, deploying Cisco Umbrella (SWG, malware protection, granular access control) to replace legacy VPN infrastructure.</li>
+            <li>Engineered and automated threat-prevention policies on Palo Alto NGFW and Check Point R80+, blocking <strong>1,000+</strong> high-risk threats each month.</li>
+            <li>Improved proactive fault-detection time by <strong>40%</strong> by automating SolarWinds monitoring for 500+ assets in a hybrid data center.</li>
+            <li>Raised first-time implementation success from 82% to <strong>92%</strong> by leading change validation across 150+ quarterly events.</li>
+            <li>Resolved <strong>500+</strong> critical incidents (network latency, link drops) using VMware and AWS diagnostics, restoring SLA compliance at a 2.5-hour average resolution time.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="job">
+        <div class="when">Aug 2017 — Jun 2019</div>
+        <div>
+          <h3>Infosys Limited</h3>
+          <div class="title">Network Engineer, NOC</div>
+          <div class="chips env"><span class="chip">Cisco</span><span class="chip">F5</span><span class="chip">Riverbed</span><span class="chip">Netcool</span><span class="chip">SIAM</span><span class="chip">SD-WAN</span><span class="chip">Meraki</span><span class="chip">Telstra network</span></div>
+          <ul>
+            <li>Improved network MTTR by <strong>28%</strong> by analysing and resolving 800+ monthly alarms for a 2,000-node carrier-grade telecom network (Telstra account).</li>
+            <li>Maintained 98.5% service availability for 200+ enterprise clients across SD-WAN, IPMAN and Ethernet infrastructure.</li>
+            <li>Provided L2/L3 operational support for a 2,000-node network spanning 70+ sites.</li>
+          </ul>
+          <div class="badge">🏆 Infosys Rising Star Award: cut critical incident escalations by 35%</div>
+        </div>
+      </article>
+
+      <article class="job">
+        <div class="when">Jan 2014 — Jan 2017</div>
+        <div>
+          <h3>Jain Irrigation Systems Ltd., Jalgaon</h3>
+          <div class="title">IT Systems Administrator</div>
+          <div class="chips env"><span class="chip">Siebel CRM</span><span class="chip">IBM Tivoli Storage Manager</span><span class="chip">Trend Micro</span><span class="chip">Windows Server</span></div>
+          <ul>
+            <li>Administered <strong>1,250+ endpoints</strong> across 5 locations, managing Trend Micro antivirus and firewall infrastructure and supporting a 300-user Siebel CRM deployment.</li>
+            <li>Cut data restore time by <strong>75%</strong> by managing 20 TB of enterprise backups across 15 servers with TSM and tuning backup policies.</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="wrap">
+      <div class="sec-head"><span class="num">03</span><h2>Education &amp; development</h2></div>
+      <div class="edu">
+        <div class="card"><h3>MBA, Systems &amp; IT</h3><p>North Maharashtra University</p></div>
+        <div class="card"><h3>B.E., Computer Engineering</h3><p>North Maharashtra University</p></div>
+        <div class="card"><h3>Diploma, Computer Engineering</h3><p>Maharashtra State Board of Technical Education</p></div>
+        <div class="card"><h3>Continuing development</h3><p>CISSP (in progress) · AI for cybersecurity &amp; SecOps · Automation &amp; scripting · Advanced security architecture</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact">
+        <div class="eyebrow">// let's talk</div>
+        <h2>Securing something critical?</h2>
+        <p>I'm open to conversations about security architecture, SASE / Zero Trust transformation, firewall estates and pre-sales engagements.</p>
+        <div class="cta" style="justify-content:center">
+          <a class="btn primary" href="mailto:vishaltupe21@gmail.com">✉ vishaltupe21@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>© <span id="yr"></span> Vishal Tupe · Pune, India</footer>
+
+<script>
+document.getElementById('yr').textContent = new Date().getFullYear();
+(function(){
+  var root = document.documentElement, btn = document.getElementById('themeBtn');
+  try { var t = localStorage.getItem('theme'); if (t) root.setAttribute('data-theme', t); } catch(e){}
+  btn.addEventListener('click', function(){
+    var cur = root.getAttribute('data-theme') ||
+      (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    var next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch(e){}
+  });
+})();
+</script>
+</body>
+</html>
