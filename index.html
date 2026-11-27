@@ -2,290 +2,969 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vishal Tupe — Network & Cloud Security Engineer</title>
-<meta name="description" content="Vishal Tupe — Senior Network & Cloud Security Engineer with 12 years designing and securing high-availability hybrid-cloud and data center environments.">
-<meta property="og:title" content="Vishal Tupe — Senior Network & Cloud Security Engineer">
-<meta property="og:description" content="Firewalls, SASE / Zero Trust, application delivery and AI-assisted SecOps for global enterprises.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vishal Tupe · Network & Cloud Security Engineer</title>
+<meta name="description" content="Vishal Tupe is a Senior Network & Cloud Security Engineer with 12 years designing, securing and operating high-availability hybrid-cloud and data center environments for global enterprises.">
+<meta name="author" content="Vishal Tupe">
+<meta name="theme-color" content="#0a0a0b" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#fafaf9" media="(prefers-color-scheme: light)">
+<link rel="canonical" href="https://visht21.github.io/">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23b3261e'/><text x='50%' y='54%' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='700' font-size='28' fill='white'>VT</text></svg>">
+<meta property="og:url" content="https://visht21.github.io/">
+<meta property="og:title" content="Vishal Tupe · Network & Cloud Security Engineer">
+<meta property="og:description" content="12 years securing networks for global enterprises: firewall estates, SASE / Zero Trust, application delivery and AI-assisted SecOps.">
+<meta property="og:image" content="https://visht21.github.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Vishal Tupe · Network & Cloud Security Engineer">
+<meta name="twitter:description" content="12 years securing networks for global enterprises.">
+<meta name="twitter:image" content="https://visht21.github.io/og.png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Vishal Tupe",
+  "jobTitle": "Senior Network & Cloud Security Engineer",
+  "url": "https://visht21.github.io/",
+  "email": "vishaltupe21@gmail.com",
+  "address": {"@type": "PostalAddress", "addressLocality": "Pune", "addressCountry": "IN"},
+  "worksFor": {"@type": "Organization", "name": "Capgemini"},
+  "alumniOf": {"@type": "CollegeOrUniversity", "name": "North Maharashtra University"},
+  "knowsAbout": ["Network Security", "Cloud Security", "Palo Alto Networks", "Cisco Secure Firewall", "Check Point", "FortiGate", "F5 BIG-IP", "Zscaler", "Cisco Umbrella", "SASE", "Zero Trust", "SecOps"]
+}
+</script>
+<script>
+  // Apply saved theme before paint to avoid a flash.
+  try { var t = localStorage.getItem('theme'); if (t) document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+</script>
 <style>
+/* ───────────────────────── tokens ───────────────────────── */
 :root{
-  --bg:#fbfaf8; --surface:#ffffff; --ink:#1b1b1b; --muted:#5f5f5f; --line:#e4e1dc;
-  --accent:#b3261e; --accent-soft:#fbeae8; --chip:#f2efea;
-  --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
-  --sans:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --bg:#fafaf9; --bg-2:#f4f3f1; --surface:#ffffff; --surface-2:#f7f6f4;
+  --line:rgba(12,12,13,.09); --line-2:rgba(12,12,13,.16);
+  --ink:#0c0c0d; --ink-2:#27272a; --muted:#57575f; --faint:#7a7a83;
+  --accent:#d23a26; --accent-2:#f06a3a; --on-accent:#ffffff;
+  --accent-soft:rgba(210,58,38,.08); --accent-line:rgba(210,58,38,.28);
+  --glow:rgba(210,58,38,.10); --node:rgba(12,12,13,.38); --edge:12,12,13;
+  --shadow:0 1px 0 rgba(255,255,255,.9) inset, 0 1px 2px rgba(0,0,0,.04), 0 8px 24px -12px rgba(0,0,0,.10);
+  --sans:"Geist",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"Geist Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --serif:"Instrument Serif",ui-serif,Georgia,serif;
+  --r:16px; --ease:cubic-bezier(.2,.7,.2,1);
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
-    --bg:#121212; --surface:#1a1a1a; --ink:#ececec; --muted:#a3a3a3; --line:#2c2c2c;
-    --accent:#ff6b5e; --accent-soft:#2a1715; --chip:#232323;
+    --bg:#0a0a0b; --bg-2:#0e0e10; --surface:#111113; --surface-2:#16161a;
+    --line:rgba(255,255,255,.08); --line-2:rgba(255,255,255,.14);
+    --ink:#f4f4f5; --ink-2:#e4e4e7; --muted:#a1a1aa; --faint:#7c7c86;
+    --accent:#ff5a45; --accent-2:#ff8a4c; --on-accent:#140806;
+    --accent-soft:rgba(255,90,69,.09); --accent-line:rgba(255,90,69,.32);
+    --glow:rgba(255,90,69,.16); --node:rgba(255,255,255,.45); --edge:255,255,255;
+    --shadow:0 1px 0 rgba(255,255,255,.04) inset, 0 10px 30px -15px rgba(0,0,0,.6);
   }
 }
 :root[data-theme="dark"]{
-  --bg:#121212; --surface:#1a1a1a; --ink:#ececec; --muted:#a3a3a3; --line:#2c2c2c;
-  --accent:#ff6b5e; --accent-soft:#2a1715; --chip:#232323;
+  --bg:#0a0a0b; --bg-2:#0e0e10; --surface:#111113; --surface-2:#16161a;
+  --line:rgba(255,255,255,.08); --line-2:rgba(255,255,255,.14);
+  --ink:#f4f4f5; --ink-2:#e4e4e7; --muted:#a1a1aa; --faint:#7c7c86;
+  --accent:#ff5a45; --accent-2:#ff8a4c; --on-accent:#140806;
+  --accent-soft:rgba(255,90,69,.09); --accent-line:rgba(255,90,69,.32);
+  --glow:rgba(255,90,69,.16); --node:rgba(255,255,255,.45); --edge:255,255,255;
+  --shadow:0 1px 0 rgba(255,255,255,.04) inset, 0 10px 30px -15px rgba(0,0,0,.6);
 }
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased}
-a{color:var(--accent);text-decoration:none}
-a:hover{text-decoration:underline}
-.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
 
-/* nav */
-header.nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
-.brand{font-weight:800;letter-spacing:-.02em;color:var(--ink)}
-.brand span{color:var(--accent)}
-.nav nav{display:flex;gap:22px;align-items:center}
-.nav nav a{color:var(--muted);font-size:.92rem;font-weight:500}
-.nav nav a:hover{color:var(--ink);text-decoration:none}
-.theme-btn{background:none;border:1px solid var(--line);color:var(--ink);border-radius:8px;width:34px;height:34px;cursor:pointer;font-size:15px}
+/* ───────────────────────── base ───────────────────────── */
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;
+  -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility;overflow-x:hidden}
+body::before{ /* film grain */
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.035;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+::selection{background:var(--accent);color:var(--on-accent)}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 28px}
+.mono{font-family:var(--mono)}
+.serif{font-family:var(--serif);font-weight:400;font-style:italic;letter-spacing:-.01em}
+.skip{position:absolute;left:-9999px;top:12px;z-index:200;background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:8px}
+.skip:focus{left:12px}
 
-/* hero */
-.hero{padding:96px 0 56px}
-.eyebrow{font-family:var(--mono);font-size:.82rem;color:var(--accent);letter-spacing:.04em}
-.hero h1{font-size:clamp(2.6rem,7vw,4.8rem);line-height:1;margin:14px 0 18px;letter-spacing:-.035em;font-weight:800}
-.hero .role{font-size:clamp(1.05rem,2.2vw,1.35rem);font-weight:600;color:var(--accent);text-transform:uppercase;letter-spacing:.06em;margin:0 0 22px}
-.hero p.lede{font-size:1.12rem;color:var(--muted);max-width:720px;margin:0 0 30px}
-.cta{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:10px;font-weight:600;font-size:.95rem;border:1px solid var(--line);color:var(--ink);background:var(--surface)}
-.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
-.btn:hover{text-decoration:none;transform:translateY(-1px)}
-.meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:28px;color:var(--muted);font-size:.92rem}
+/* ───────────────────────── nav ───────────────────────── */
+.nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:50;width:min(1120px,calc(100% - 28px));
+  display:flex;align-items:center;justify-content:space-between;gap:12px;height:56px;padding:0 10px 0 16px;border-radius:14px;
+  background:color-mix(in srgb,var(--bg) 70%,transparent);border:1px solid transparent;
+  backdrop-filter:saturate(1.6) blur(14px);-webkit-backdrop-filter:saturate(1.6) blur(14px);transition:border-color .3s,box-shadow .3s}
+.nav.scrolled{border-color:var(--line);box-shadow:var(--shadow)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:600;letter-spacing:-.01em;font-size:15px}
+.logo-mark{width:28px;height:28px;border-radius:8px;display:grid;place-items:center;background:var(--ink);color:var(--bg);
+  font:600 12px/1 var(--mono);letter-spacing:-.04em}
+.nav-links{display:flex;align-items:center;gap:2px}
+.nav-links a{font-size:14px;color:var(--muted);padding:8px 12px;border-radius:9px;transition:color .2s,background .2s}
+.nav-links a:hover,.nav-links a.active{color:var(--ink);background:var(--accent-soft)}
+.nav-links a.active{color:var(--accent)}
+.nav-right{display:flex;align-items:center;gap:6px}
+.kbd-btn{display:flex;align-items:center;gap:8px;height:34px;padding:0 8px 0 12px;border-radius:9px;border:1px solid var(--line);
+  color:var(--muted);font-size:13px;transition:border-color .2s,color .2s}
+.kbd-btn:hover{border-color:var(--line-2);color:var(--ink)}
+kbd{font:500 11px/1 var(--mono);padding:4px 6px;border-radius:5px;border:1px solid var(--line);background:var(--surface-2);color:var(--muted)}
+.icon-btn{width:34px;height:34px;display:grid;place-items:center;border-radius:9px;border:1px solid var(--line);color:var(--muted);transition:border-color .2s,color .2s}
+.icon-btn:hover{color:var(--ink);border-color:var(--line-2)}
+.icon-btn svg{width:16px;height:16px}
+.i-sun{display:none}
+:root[data-theme="dark"] .i-sun{display:block} :root[data-theme="dark"] .i-moon{display:none}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .i-sun{display:block} :root:not([data-theme="light"]) .i-moon{display:none}}
 
-/* stats */
-.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:24px}
-.stat{padding:28px 20px;border-left:1px solid var(--line)}
-.stat:first-child{border-left:none;padding-left:0}
-.stat b{display:block;font-size:2.4rem;font-weight:800;color:var(--accent);letter-spacing:-.03em;line-height:1.1}
-.stat small{display:block;margin-top:6px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;font-size:.74rem}
+/* ───────────────────────── hero ───────────────────────── */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;padding:140px 0 72px;isolation:isolate;overflow:hidden}
+#net{position:absolute;inset:0;width:100%;height:100%;z-index:-1;
+  -webkit-mask-image:radial-gradient(ellipse 80% 70% at 70% 40%,#000 25%,transparent 75%);
+          mask-image:radial-gradient(ellipse 80% 70% at 70% 40%,#000 25%,transparent 75%)}
+.hero::before{content:"";position:absolute;z-index:-2;width:900px;height:900px;right:-260px;top:-280px;border-radius:50%;
+  background:radial-gradient(circle,var(--glow),transparent 60%);filter:blur(10px)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-3;opacity:.5;
+  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+  background-size:64px 64px;-webkit-mask-image:radial-gradient(ellipse 70% 60% at 50% 30%,#000,transparent 75%);mask-image:radial-gradient(ellipse 70% 60% at 50% 30%,#000,transparent 75%)}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:6px 14px 6px 8px;border-radius:999px;border:1px solid var(--line);
+  background:color-mix(in srgb,var(--surface) 70%,transparent);font-size:13px;color:var(--muted);backdrop-filter:blur(6px)}
+.pill b{font-weight:500;color:var(--ink)}
+.dot{position:relative;width:8px;height:8px;border-radius:50%;background:#22c55e;margin-left:4px;flex:none}
+.dot::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:1px solid #22c55e;animation:ping 2s var(--ease) infinite}
+@keyframes ping{0%{transform:scale(.6);opacity:1}100%{transform:scale(1.8);opacity:0}}
+.hero h1{font-size:clamp(2.7rem,6.6vw,5.6rem);line-height:.98;letter-spacing:-.045em;font-weight:500;margin:28px 0 0;max-width:13ch}
+.hero h1 .serif{font-size:1.08em;letter-spacing:-.02em;color:var(--accent)}
+.hero-sub{display:grid;grid-template-columns:minmax(0,560px) auto;gap:40px;align-items:end;justify-content:space-between;margin-top:36px}
+.hero-sub p{margin:0;font-size:clamp(1.02rem,1.5vw,1.16rem);color:var(--muted);line-height:1.65}
+.hero-sub p strong{color:var(--ink);font-weight:500}
+.cta{display:flex;gap:10px;flex-wrap:wrap}
+.btn{position:relative;display:inline-flex;align-items:center;gap:10px;height:46px;padding:0 20px;border-radius:12px;font-size:15px;font-weight:500;
+  border:1px solid var(--line-2);background:var(--surface);transition:transform .25s var(--ease),border-color .2s,background .2s,box-shadow .25s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px);border-color:var(--ink)}
+.btn svg{width:16px;height:16px;transition:transform .25s var(--ease)}
+.btn:hover svg.arrow{transform:translateX(3px)}
+.btn-primary{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn-primary:hover{box-shadow:0 10px 30px -10px var(--accent);background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.hero-foot{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:56px;padding-top:24px;border-top:1px solid var(--line);font-size:13px;color:var(--faint)}
+.hero-foot span{display:inline-flex;align-items:center;gap:8px}
+.hero-foot svg{width:14px;height:14px;opacity:.8}
 
-/* sections */
-section{padding:64px 0}
-.sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:32px}
-.sec-head .num{font-family:var(--mono);color:var(--accent);font-size:.85rem}
-.sec-head h2{margin:0;font-size:1.7rem;letter-spacing:-.02em}
+/* vendor marquee */
+.marquee{position:relative;overflow:hidden;border-block:1px solid var(--line);padding:22px 0;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.marquee-track{display:flex;gap:56px;width:max-content;animation:scroll 40s linear infinite}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee-track span{font:500 15px/1 var(--mono);color:var(--faint);letter-spacing:-.01em;white-space:nowrap;display:flex;align-items:center;gap:56px}
+.marquee-track span::after{content:"";width:4px;height:4px;border-radius:50%;background:var(--line-2)}
+@keyframes scroll{to{transform:translateX(-50%)}}
 
-/* skills */
-.skills{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
-.skill{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px}
-.skill h3{margin:0 0 12px;font-size:1.02rem}
+/* ───────────────────────── sections ───────────────────────── */
+section{padding:128px 0;position:relative;scroll-margin-top:96px}
+#top{scroll-margin-top:0}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font:500 12px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.eyebrow::before{content:"";width:18px;height:1px;background:currentColor}
+.sec-title{font-size:clamp(2rem,4.2vw,3.25rem);line-height:1.04;letter-spacing:-.04em;font-weight:500;margin:18px 0 0;max-width:18ch}
+.sec-title .serif{color:var(--muted)}
+.sec-lede{color:var(--muted);max-width:52ch;margin:18px 0 0;font-size:1.05rem}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:56px;flex-wrap:wrap}
+
+/* cards + spotlight */
+.card{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden;isolation:isolate}
+.spot::before{content:"";position:absolute;inset:0;z-index:-1;opacity:0;transition:opacity .4s;
+  background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),var(--accent-soft),transparent 45%)}
+.spot::after{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;pointer-events:none;opacity:0;transition:opacity .4s;
+  background:radial-gradient(300px circle at var(--mx,50%) var(--my,50%),var(--accent-line),transparent 50%);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+.spot:hover::before,.spot:hover::after{opacity:1}
+
+/* impact bento */
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.cell{padding:28px;display:flex;flex-direction:column;justify-content:space-between;min-height:210px}
+.cell.a{grid-column:span 2;grid-row:span 2}
+.cell.b,.cell.c,.cell.d,.cell.e{grid-column:span 2}
+.cell.f,.cell.g{grid-column:span 3;min-height:180px}
+.cell-label{font:500 12px/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--faint)}
+.num{font-size:clamp(2.6rem,4.6vw,3.6rem);font-weight:500;letter-spacing:-.05em;line-height:1;font-variant-numeric:tabular-nums}
+.num sup{font-size:.45em;letter-spacing:-.02em;color:var(--accent);vertical-align:top;margin-left:2px}
+.cell p{margin:10px 0 0;color:var(--muted);font-size:14.5px;line-height:1.55}
+.cell.a .num{font-size:clamp(4.5rem,9vw,7.5rem)}
+.cell.a .serif-big{font-family:var(--serif);font-style:italic;font-size:clamp(1.5rem,2.4vw,1.9rem);line-height:1.2;letter-spacing:-.01em;color:var(--ink-2);margin-top:18px}
+.dc-dots{display:flex;gap:6px;margin-top:14px}
+.dc-dots i{width:10px;height:10px;border-radius:3px;background:var(--accent);opacity:.15;transition:opacity .5s}
+.in .dc-dots i{opacity:1}
+.dc-dots i:nth-child(2){transition-delay:.08s}.dc-dots i:nth-child(3){transition-delay:.16s}.dc-dots i:nth-child(4){transition-delay:.24s}
+.dc-dots i:nth-child(5){transition-delay:.32s}.dc-dots i:nth-child(6){transition-delay:.40s}.dc-dots i:nth-child(7){transition-delay:.48s}.dc-dots i:nth-child(8){transition-delay:.56s}
+.bars{display:grid;gap:8px;margin-top:14px;font:500 11px/1 var(--mono);color:var(--faint)}
+.bar{display:grid;grid-template-columns:42px 1fr;align-items:center;gap:10px}
+.bar div{height:6px;border-radius:99px;background:var(--line);overflow:hidden}
+.bar div::after{content:"";display:block;height:100%;width:0;border-radius:inherit;background:var(--faint);transition:width 1.2s var(--ease) .2s}
+.bar.after div::after{background:var(--accent)}
+.in .bar.before div::after{width:100%} .in .bar.after div::after{width:37.5%}
+.meter{height:6px;border-radius:99px;background:var(--line);margin-top:14px;overflow:hidden}
+.meter::after{content:"";display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--accent-2));border-radius:inherit;transition:width 1.4s var(--ease) .2s}
+.in .meter::after{width:var(--w,100%)}
+
+/* pillars */
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.pillar{padding:32px 28px 30px;display:flex;flex-direction:column}
+.p-icon{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;border:1px solid var(--line);background:var(--surface-2);color:var(--accent);margin-bottom:28px}
+.p-icon svg{width:20px;height:20px}
+.p-idx{position:absolute;top:28px;right:28px;font:500 12px/1 var(--mono);color:var(--faint)}
+.pillar h3{margin:0;font-size:1.35rem;font-weight:500;letter-spacing:-.025em}
+.pillar > p{margin:10px 0 22px;color:var(--muted);font-size:15px}
+.ticks{list-style:none;margin:auto 0 0;padding:20px 0 0;border-top:1px dashed var(--line-2);display:grid;gap:10px}
+.ticks li{display:flex;gap:10px;font-size:14px;color:var(--ink-2);line-height:1.45}
+.ticks li::before{content:"";flex:none;width:6px;height:6px;margin-top:7px;border-radius:2px;background:var(--accent);transform:rotate(45deg)}
+
+/* experience tabs */
+.xp{display:grid;grid-template-columns:280px 1fr;gap:48px;align-items:start}
+.xp-tabs{position:sticky;top:100px;display:flex;flex-direction:column;border-left:1px solid var(--line)}
+.xp-tab{position:relative;text-align:left;padding:16px 18px 16px 22px;display:grid;gap:4px;transition:background .2s;border-radius:0 10px 10px 0}
+.xp-tab::before{content:"";position:absolute;left:-1px;top:12px;bottom:12px;width:2px;border-radius:2px;background:var(--accent);transform:scaleY(0);transition:transform .35s var(--ease)}
+.xp-tab:hover{background:var(--accent-soft)}
+.xp-tab[aria-selected="true"]::before{transform:scaleY(1)}
+.xp-co{font-weight:500;font-size:15px;letter-spacing:-.01em;color:var(--muted);transition:color .2s}
+.xp-tab[aria-selected="true"] .xp-co{color:var(--ink)}
+.xp-yr{font:400 12px/1 var(--mono);color:var(--faint)}
+.xp-panel{animation:fadeUp .5s var(--ease)}
+.xp-panel[hidden]{display:none}
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.xp-head{display:flex;justify-content:space-between;align-items:start;gap:20px;flex-wrap:wrap;padding-bottom:24px;border-bottom:1px solid var(--line)}
+.xp-head h3{margin:0;font-size:clamp(1.4rem,2.4vw,1.8rem);font-weight:500;letter-spacing:-.03em;line-height:1.15}
+.xp-role{color:var(--accent);margin-top:6px;font-size:15px;font-weight:500}
+.xp-when{font:400 13px/1 var(--mono);color:var(--faint);padding:8px 12px;border:1px solid var(--line);border-radius:8px;white-space:nowrap}
+.xp-group{margin-top:28px}
+.xp-group h4{margin:0 0 6px;font:500 12px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
+.xp-list{list-style:none;margin:0;padding:0}
+.xp-list li{position:relative;padding:14px 0 14px 28px;border-bottom:1px solid var(--line);color:var(--muted);font-size:15.5px;line-height:1.6}
+.xp-list li:last-child{border-bottom:0}
+.xp-list li::before{content:"→";position:absolute;left:0;top:14px;color:var(--accent);font-family:var(--mono);font-size:13px}
+.xp-list strong{color:var(--ink);font-weight:500}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
-.chip{font-family:var(--mono);font-size:.76rem;background:var(--chip);color:var(--ink);padding:4px 9px;border-radius:6px}
+.chip{font:400 12px/1 var(--mono);padding:7px 10px;border-radius:7px;border:1px solid var(--line);background:var(--surface-2);color:var(--ink-2);white-space:nowrap}
+.xp-env{margin-top:28px;padding-top:24px;border-top:1px solid var(--line)}
+.xp-env h4{margin:0 0 12px;font:500 12px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
+.award{display:flex;gap:14px;align-items:center;margin-top:24px;padding:16px 18px;border-radius:12px;border:1px solid var(--accent-line);background:var(--accent-soft);font-size:14.5px;color:var(--ink-2)}
+.award svg{width:22px;height:22px;color:var(--accent);flex:none}
 
-/* timeline */
-.job{display:grid;grid-template-columns:200px 1fr;gap:32px;padding:32px 0;border-top:1px solid var(--line)}
-.job:first-of-type{border-top:none;padding-top:0}
-.when{font-family:var(--mono);font-size:.85rem;color:var(--muted)}
-.when .now{display:inline-block;margin-top:8px;background:var(--accent-soft);color:var(--accent);padding:2px 8px;border-radius:6px;font-size:.74rem}
-.job h3{margin:0;font-size:1.25rem;letter-spacing:-.01em}
-.job .title{color:var(--accent);font-weight:600;margin:2px 0 12px}
-.job ul{margin:14px 0 0;padding-left:18px}
-.job li{margin:8px 0}
-.job li::marker{color:var(--accent)}
-.env{margin-top:6px}
-.badge{display:inline-flex;align-items:center;gap:6px;margin-top:14px;font-size:.85rem;font-weight:600;color:var(--accent);background:var(--accent-soft);padding:6px 12px;border-radius:8px}
+/* toolkit */
+.toolkit{border-top:1px solid var(--line)}
+.tk-row{display:grid;grid-template-columns:260px 1fr;gap:32px;padding:26px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.tk-row h3{margin:0;font-size:15px;font-weight:500;letter-spacing:-.01em;display:flex;gap:14px;align-items:baseline}
+.tk-row h3 .mono{font-size:12px;color:var(--faint);font-weight:400}
+.tk-row .chip{transition:border-color .2s,color .2s}
+.tk-row:hover .chip{border-color:var(--line-2)}
+.tk-row .chip:hover{border-color:var(--accent);color:var(--accent)}
 
 /* education */
-.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
-.edu .card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px}
-.edu h3{margin:0 0 6px;font-size:1rem}
-.edu p{margin:0;color:var(--muted);font-size:.93rem}
+.edu{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.edu .card{padding:26px;min-height:190px;display:flex;flex-direction:column}
+.edu-tag{font:500 11px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--faint);margin-bottom:auto}
+.edu h3{margin:28px 0 6px;font-size:1.1rem;font-weight:500;letter-spacing:-.02em;line-height:1.3}
+.edu p{margin:0;color:var(--muted);font-size:14px;line-height:1.5}
+.edu .hl{border-color:var(--accent-line);background:linear-gradient(160deg,var(--accent-soft),var(--surface) 60%)}
+.edu .hl .edu-tag{color:var(--accent);display:flex;align-items:center;gap:10px}
+.edu .hl .dot{background:var(--accent);margin:0}
+.edu .hl .dot::after{border-color:var(--accent)}
 
 /* contact */
-.contact{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:48px;text-align:center}
-.contact h2{font-size:clamp(1.6rem,4vw,2.3rem);margin:0 0 10px;letter-spacing:-.02em}
-.contact p{color:var(--muted);margin:0 auto 26px;max-width:560px}
-footer{padding:36px 0 48px;color:var(--muted);font-size:.85rem;text-align:center}
+.contact{padding:120px 0 64px}
+.contact-card{padding:clamp(36px,6vw,80px);text-align:center;background:
+  radial-gradient(600px circle at 50% 0%,var(--glow),transparent 60%),var(--surface)}
+.contact h2{font-size:clamp(2.4rem,6vw,4.8rem);line-height:1;letter-spacing:-.045em;font-weight:500;margin:22px auto 0;max-width:14ch}
+.contact h2 .serif{color:var(--accent)}
+.contact p{color:var(--muted);max-width:50ch;margin:22px auto 36px;font-size:1.05rem}
+.email-big{display:inline-flex;align-items:center;gap:14px;font-size:clamp(1.05rem,2.6vw,1.6rem);letter-spacing:-.02em;font-weight:500;
+  padding:14px 14px 14px 24px;border-radius:16px;border:1px solid var(--line-2);background:var(--bg);max-width:100%}
+.email-big a{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .35s var(--ease)}
+.email-big a:hover{background-size:100% 1px}
+.copy{height:40px;padding:0 14px;border-radius:10px;background:var(--ink);color:var(--bg);font-size:13px;font-weight:500;display:inline-flex;align-items:center;gap:8px;flex:none;transition:background .2s}
+.copy:hover{background:var(--accent);color:var(--on-accent)}
+.copy svg{width:14px;height:14px}
+.contact-meta{display:flex;justify-content:center;gap:10px 28px;flex-wrap:wrap;margin-top:36px;font:400 13px/1 var(--mono);color:var(--faint)}
+.contact-meta span{display:inline-flex;gap:8px;align-items:center}
 
-@media (max-width:760px){
-  .nav nav a{display:none}
-  .hero{padding:56px 0 36px}
-  .stats{grid-template-columns:repeat(2,1fr)}
-  .stat{padding:20px 14px}
-  .stat:nth-child(odd){border-left:none;padding-left:0}
-  .stat:nth-child(n+3){border-top:1px solid var(--line)}
-  .stat b{font-size:1.9rem}
-  .job{grid-template-columns:1fr;gap:10px}
-  .wrap{padding:0 16px}
-  .contact{padding:32px 20px}
-  section{padding:48px 0}
+footer{padding:28px 0 40px}
+.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--faint);border-top:1px solid var(--line);padding-top:28px}
+.foot a:hover{color:var(--ink)}
+
+/* toast */
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);opacity:0;pointer-events:none;z-index:120;
+  background:var(--ink);color:var(--bg);font-size:14px;padding:10px 16px;border-radius:10px;display:flex;gap:8px;align-items:center;
+  transition:opacity .3s,transform .3s var(--ease);box-shadow:0 10px 40px -10px rgba(0,0,0,.4)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.toast svg{width:16px;height:16px;color:#22c55e}
+
+/* command palette */
+.cmdk{position:fixed;inset:0;z-index:150;display:none;align-items:flex-start;justify-content:center;padding:14vh 16px 16px;
+  background:color-mix(in srgb,var(--bg) 55%,transparent);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.cmdk.open{display:flex;animation:fade .15s ease}
+@keyframes fade{from{opacity:0}}
+.cmdk-box{width:min(560px,100%);background:var(--surface);border:1px solid var(--line-2);border-radius:16px;overflow:hidden;
+  box-shadow:0 30px 80px -20px rgba(0,0,0,.45);animation:pop .2s var(--ease)}
+@keyframes pop{from{transform:scale(.97) translateY(-6px);opacity:0}}
+.cmdk-in{display:flex;align-items:center;gap:12px;padding:0 18px;border-bottom:1px solid var(--line)}
+.cmdk-in svg{width:18px;height:18px;color:var(--faint);flex:none}
+.cmdk-in input{flex:1;height:56px;border:0;outline:0;background:none;color:var(--ink);font:inherit;font-size:16px}
+.cmdk-in input::placeholder{color:var(--faint)}
+.cmdk-list{list-style:none;margin:0;padding:8px;max-height:340px;overflow:auto}
+.cmdk-sec{font:500 11px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--faint);padding:12px 12px 8px}
+.cmdk-item{display:flex;align-items:center;gap:12px;padding:11px 12px;border-radius:10px;font-size:14.5px;color:var(--ink-2);cursor:pointer}
+.cmdk-item svg{width:16px;height:16px;color:var(--faint)}
+.cmdk-item kbd{margin-left:auto}
+.cmdk-item.sel{background:var(--accent-soft);color:var(--ink)}
+.cmdk-item.sel svg{color:var(--accent)}
+.cmdk-empty{padding:24px;text-align:center;color:var(--faint);font-size:14px}
+.cmdk-foot{display:flex;gap:16px;padding:10px 16px;border-top:1px solid var(--line);font-size:12px;color:var(--faint)}
+.cmdk-foot span{display:flex;gap:6px;align-items:center}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.06s}.d2{transition-delay:.12s}.d3{transition-delay:.18s}.d4{transition-delay:.24s}
+
+/* ───────────────────────── responsive ───────────────────────── */
+@media (max-width:980px){
+  .bento{grid-template-columns:repeat(2,1fr)}
+  .cell.a{grid-column:span 2;grid-row:auto}
+  .cell.b,.cell.c,.cell.d,.cell.e{grid-column:span 1}
+  .cell.f,.cell.g{grid-column:span 2}
+  .pillars{grid-template-columns:1fr}
+  .edu{grid-template-columns:repeat(2,1fr)}
+  .xp{grid-template-columns:1fr;gap:28px}
+  .xp-tabs{position:relative;top:0;flex-direction:row;overflow-x:auto;border-left:0;border-bottom:1px solid var(--line);scrollbar-width:none;margin:0 -28px;padding:0 28px}
+  .xp-tabs::-webkit-scrollbar{display:none}
+  .xp-tab{border-radius:10px 10px 0 0;padding:12px 16px;flex:none}
+  .xp-tab::before{left:12px;right:12px;top:auto;bottom:-1px;width:auto;height:2px;transform:scaleX(0)}
+  .xp-tab[aria-selected="true"]::before{transform:scaleX(1)}
+  .hero-sub{grid-template-columns:1fr;gap:28px}
 }
-@media print{header.nav,.theme-btn,.cta{display:none}}
+@media (max-width:760px){
+  .nav-links,.kbd-btn{display:none}
+  .wrap{padding:0 20px}
+  .xp-tabs{margin:0 -20px;padding:0 20px}
+  section{padding:88px 0}
+  .hero{padding:120px 0 56px;min-height:auto}
+  .hero h1{max-width:none}
+  .sec-head{margin-bottom:36px}
+  .tk-row{grid-template-columns:1fr;gap:14px;padding:22px 0}
+  .cell{padding:22px;min-height:170px}
+}
+@media (max-width:520px){
+  .pill-name{display:none}
+  .pill{font-size:12.5px}
+  .bento{grid-template-columns:1fr}
+  .cell.a,.cell.b,.cell.c,.cell.d,.cell.e,.cell.f,.cell.g{grid-column:auto}
+  .edu{grid-template-columns:1fr}
+  .edu .card{min-height:auto}
+  .btn{flex:1;justify-content:center}
+  .email-big{flex-direction:column;gap:12px;padding:18px;width:100%}
+  .copy{width:100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+}
+@media print{
+  .nav,#net,.marquee,.cmdk,.toast,.cta,body::before{display:none!important}
+  .reveal{opacity:1;transform:none}
+  section{padding:32px 0}
+}
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<header class="nav">
-  <div class="wrap">
-    <a class="brand" href="#top">Vishal<span>.</span>Tupe</a>
-    <nav>
-      <a href="#skills">Expertise</a>
-      <a href="#experience">Experience</a>
-      <a href="#education">Education</a>
-      <a href="#contact">Contact</a>
-      <button class="theme-btn" id="themeBtn" aria-label="Toggle dark mode">◐</button>
-    </nav>
+<!-- SVG icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 3.4 8.4 8 9 4.6-.6 8-4 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-blueprint" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><path d="M6.5 10v4a3 3 0 0 0 3 3H14M17.5 14v-4a3 3 0 0 0-3-3H10"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></symbol>
+  <symbol id="i-award" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 8 5-3 5 3-1.5-8"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+  <symbol id="i-hash" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h16M4 15h16M10 3 8 21M16 3l-2 18"/></symbol>
+  <symbol id="i-half" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18Z" fill="currentColor"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+</svg>
+
+<header class="nav" id="nav">
+  <a class="logo" href="#top" aria-label="Vishal Tupe, home"><span class="logo-mark">VT</span><span>Vishal Tupe</span></a>
+  <nav class="nav-links" aria-label="Primary">
+    <a href="#impact">Impact</a>
+    <a href="#work">Work</a>
+    <a href="#experience">Experience</a>
+    <a href="#toolkit">Toolkit</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="nav-right">
+    <button class="kbd-btn" id="cmdkBtn" aria-label="Open command menu">Search <kbd id="kbdHint">⌘K</kbd></button>
+    <button class="icon-btn" id="themeBtn" aria-label="Toggle color theme">
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
   </div>
 </header>
 
-<main id="top">
-  <div class="wrap">
-    <div class="hero">
-      <div class="eyebrow">// 12 years securing enterprise networks</div>
-      <h1>Vishal Tupe</h1>
-      <p class="role">Senior Network &amp; Cloud Security Engineer</p>
-      <p class="lede">I design, secure and operate high-availability (99.9%+) hybrid-cloud and data center environments for global enterprises, including a Tier-1 investment bank. I own the full arc, from pre-sales architecture and RFP defence through build, hardening and 24×7 operations. Along the way I use AI-assisted SecOps automation to cut risk, cost and resolution time at scale.</p>
-      <div class="cta">
-        <a class="btn primary" href="mailto:vishaltupe21@gmail.com">✉ Get in touch</a>
-        <a class="btn" href="#experience">View experience →</a>
+<main id="main">
+  <!-- ═════════ HERO ═════════ -->
+  <section class="hero" id="top">
+    <canvas id="net" aria-hidden="true"></canvas>
+    <div class="wrap">
+      <div class="pill reveal"><span class="dot"></span><b class="pill-name">Vishal Tupe</b><span class="pill-name" aria-hidden="true">·</span><span>Senior Network &amp; Cloud Security Engineer</span></div>
+      <h1 class="reveal d1">I secure the networks enterprises <span class="serif">can't afford</span> to lose.</h1>
+      <div class="hero-sub">
+        <p class="reveal d2">For <strong>12 years</strong> I've designed, hardened and run high-availability hybrid-cloud and data center environments, including for a <strong>Tier-1 investment bank</strong>. My work covers the whole lifecycle, from pre-sales architecture and RFP defence to 24×7 operations, sped up by AI-assisted SecOps.</p>
+        <div class="cta reveal d3">
+          <a class="btn btn-primary" href="#contact">Start a conversation <svg class="arrow"><use href="#i-arrow"/></svg></a>
+          <a class="btn" href="#experience">See my work</a>
+        </div>
       </div>
-      <div class="meta">
-        <span>📍 Hinjewadi, Pune, India</span>
-        <span>🛡 Palo Alto · Cisco · Check Point · FortiGate · F5 · Zscaler</span>
+      <div class="hero-foot reveal d4">
+        <span><svg><use href="#i-pin"/></svg>Pune, India</span>
+        <span><svg><use href="#i-shield"/></svg>Currently at Capgemini</span>
+        <span><svg><use href="#i-clock"/></svg><span id="heroTime">IST</span></span>
       </div>
     </div>
+  </section>
 
-    <div class="stats">
-      <div class="stat"><b>8</b><small>Global data centers secured</small></div>
-      <div class="stat"><b>500+</b><small>Firewall estate hardened</small></div>
-      <div class="stat"><b>62%</b><small>Faster incident resolution</small></div>
-      <div class="stat"><b>3,000+</b><small>Users moved to SASE</small></div>
+  <div class="marquee" aria-label="Platforms I work with">
+    <div class="marquee-track">
+      <span>Palo Alto Networks</span><span>Cisco Secure Firewall</span><span>Check Point</span><span>FortiGate</span><span>F5 BIG-IP</span><span>Zscaler</span><span>Cisco Umbrella</span><span>AWS</span><span>VMware</span><span>Splunk</span><span>IBM QRadar</span><span>Terraform</span><span>Ansible</span><span>Python</span>
+      <span aria-hidden="true">Palo Alto Networks</span><span aria-hidden="true">Cisco Secure Firewall</span><span aria-hidden="true">Check Point</span><span aria-hidden="true">FortiGate</span><span aria-hidden="true">F5 BIG-IP</span><span aria-hidden="true">Zscaler</span><span aria-hidden="true">Cisco Umbrella</span><span aria-hidden="true">AWS</span><span aria-hidden="true">VMware</span><span aria-hidden="true">Splunk</span><span aria-hidden="true">IBM QRadar</span><span aria-hidden="true">Terraform</span><span aria-hidden="true">Ansible</span><span aria-hidden="true">Python</span>
     </div>
   </div>
 
-  <section id="skills">
+  <!-- ═════════ IMPACT ═════════ -->
+  <section id="impact">
     <div class="wrap">
-      <div class="sec-head"><span class="num">01</span><h2>Technical expertise</h2></div>
-      <div class="skills">
-        <div class="skill"><h3>Firewall &amp; Security</h3><div class="chips"><span class="chip">Palo Alto NGFW</span><span class="chip">Panorama</span><span class="chip">Cisco FTD / FMC / ASA</span><span class="chip">Check Point R80+</span><span class="chip">FortiGate</span><span class="chip">IPS/IDS</span><span class="chip">Malware protection</span></div></div>
-        <div class="skill"><h3>SASE &amp; Zero Trust</h3><div class="chips"><span class="chip">Zscaler</span><span class="chip">Cisco Umbrella</span><span class="chip">Zero Trust architecture</span><span class="chip">SASE design &amp; migration</span></div></div>
-        <div class="skill"><h3>Application Delivery</h3><div class="chips"><span class="chip">F5 BIG-IP LTM</span><span class="chip">GTM / GSLB</span><span class="chip">APM</span><span class="chip">iRules</span><span class="chip">Citrix ADC</span><span class="chip">HAProxy</span><span class="chip">NGINX</span></div></div>
-        <div class="skill"><h3>Cloud &amp; Automation</h3><div class="chips"><span class="chip">AWS</span><span class="chip">VMware</span><span class="chip">Python</span><span class="chip">Ansible</span><span class="chip">Terraform</span><span class="chip">n8n</span></div></div>
-        <div class="skill"><h3>SecOps</h3><div class="chips"><span class="chip">IBM QRadar</span><span class="chip">Splunk</span><span class="chip">AI-assisted SecOps</span><span class="chip">Incident response &amp; RCA</span><span class="chip">TACACS+</span><span class="chip">RADIUS</span><span class="chip">MFA</span></div></div>
-        <div class="skill"><h3>Networking</h3><div class="chips"><span class="chip">MPLS</span><span class="chip">BGP</span><span class="chip">OSPF</span><span class="chip">VLANs</span><span class="chip">STP</span><span class="chip">SD-WAN</span><span class="chip">IPsec &amp; SSL/TLS VPN</span></div></div>
-        <div class="skill"><h3>Observability &amp; ITSM</h3><div class="chips"><span class="chip">SolarWinds</span><span class="chip">Netcool</span><span class="chip">Wireshark</span><span class="chip">ServiceNow</span><span class="chip">ITIL</span></div></div>
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow reveal">Impact</span>
+          <h2 class="sec-title reveal d1">Results, <span class="serif">measured.</span></h2>
+        </div>
+        <p class="sec-lede reveal d2">Security only matters if the business stays up. These are the numbers I'm accountable for.</p>
+      </div>
+
+      <div class="bento">
+        <div class="card spot cell a reveal">
+          <span class="cell-label">Experience</span>
+          <div>
+            <div class="num"><span data-count="12">12</span><sup>yrs</sup></div>
+            <div class="serif-big">From carrier-grade telecom to Tier-1 banking, securing infrastructure where downtime isn't an option.</div>
+          </div>
+        </div>
+        <div class="card spot cell b reveal d1">
+          <span class="cell-label">Global data centers secured</span>
+          <div>
+            <div class="num"><span data-count="8">8</span></div>
+            <div class="dc-dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <p>HA security fabric at 99.9% uptime, with failover in under 30 seconds.</p>
+          </div>
+        </div>
+        <div class="card spot cell c reveal d2">
+          <span class="cell-label">Firewall estate hardened</span>
+          <div>
+            <div class="num"><span data-count="500">500</span><sup>+</sup></div>
+            <div class="meter" style="--w:40%" aria-hidden="true"></div>
+            <p>Multi-vendor devices audited, with 40% of critical vulnerabilities remediated.</p>
+          </div>
+        </div>
+        <div class="card spot cell d reveal d3">
+          <span class="cell-label">Faster incident resolution</span>
+          <div>
+            <div class="num"><span data-count="62">62</span><sup>%</sup></div>
+            <div class="bars" aria-hidden="true">
+              <div class="bar before"><span>4h</span><div></div></div>
+              <div class="bar after"><span>90m</span><div></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="card spot cell e reveal d4">
+          <span class="cell-label">Users moved to SASE</span>
+          <div>
+            <div class="num"><span data-count="3000" data-sep="1">3,000</span><sup>+</sup></div>
+            <div class="meter" aria-hidden="true"></div>
+            <p>Legacy VPNs replaced with cloud-delivered security.</p>
+          </div>
+        </div>
+        <div class="card spot cell f reveal d1">
+          <span class="cell-label">Enterprise accounts architected</span>
+          <div>
+            <div class="num"><span data-count="15">15</span><sup>+</sup></div>
+            <p>Pre-sales architecture, BoMs and licensing models across Cisco, Palo Alto and F5. Contributed to 30% client retention and ARR expansion.</p>
+          </div>
+        </div>
+        <div class="card spot cell g reveal d2">
+          <span class="cell-label">Less manual SOC effort</span>
+          <div>
+            <div class="num"><span data-count="40">40</span><sup>%</sup></div>
+            <p>AI-driven SecOps workflow (Python, Cisco AI) that automates anomaly detection and threat hunting for L2 analysts.</p>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <section id="experience">
+  <!-- ═════════ WHAT I DO ═════════ -->
+  <section id="work" style="padding-top:0">
     <div class="wrap">
-      <div class="sec-head"><span class="num">02</span><h2>Experience</h2></div>
-
-      <article class="job">
-        <div class="when">Oct 2022 — Present<br><span class="now">Current</span></div>
+      <div class="sec-head">
         <div>
-          <h3>Capgemini Technology Services India Ltd.</h3>
-          <div class="title">Senior Security Technical Lead &amp; Pre-Sales Solution Architect</div>
-          <div class="chips env"><span class="chip">Cisco FTD/FMC/ASA</span><span class="chip">Palo Alto</span><span class="chip">Check Point</span><span class="chip">FortiGate</span><span class="chip">F5 BIG-IP</span><span class="chip">Cisco Security Cloud Control</span><span class="chip">AWS</span><span class="chip">VMware</span><span class="chip">Zscaler</span><span class="chip">Cisco Umbrella</span><span class="chip">ServiceNow</span><span class="chip">Terraform</span><span class="chip">Python</span></div>
-          <ul>
-            <li>Architected a redundant, high-availability security fabric across <strong>8 global data centers</strong> with 99.9% uptime, using active/passive HA clusters (Palo Alto, Cisco FTD) that fail over in under 30 seconds.</li>
-            <li>Cut policy deployment time by <strong>45%</strong> with a hybrid-cloud security solution (Cisco Security Cloud Control, Zero Trust) that connects AWS and on-premises environments through automated policy orchestration.</li>
-            <li>Improved application response times by <strong>35%</strong> and kept 99.9% availability for 40+ business-critical apps using F5 BIG-IP (LTM/GTM) with custom iRules.</li>
-            <li>Led a SASE transformation for <strong>1,000+ remote users</strong>, replacing legacy VPNs with Cisco Umbrella (SWG, cloud-delivered firewall) at 99.5% service availability.</li>
-            <li>Cut L2 SOC manual threat-investigation effort by <strong>40%</strong> with an AI-driven SecOps workflow (Python, Cisco AI) for automated anomaly detection and threat hunting.</li>
-            <li>Brought MTTR for security incidents down from 4 hours to 90 minutes (<strong>62.5%</strong>) through ITIL-aligned change and incident management, with a 98% first-pass success rate across 200+ annual changes.</li>
-            <li>Remediated 40% of critical vulnerabilities across a <strong>500+ device</strong> multi-vendor firewall estate through a hardening program and systematic policy audit.</li>
-            <li>Acted as pre-sales solution architect for <strong>15+ enterprise accounts</strong>, including a Tier-1 global investment bank. Produced reference designs, bills of material and licensing models, and contributed to 30% client retention and ARR expansion.</li>
-            <li>Wrote technical responses for enterprise RFPs/RFIs, led competitive positioning, and turned customer requirements into scoped architectures with TCO and migration comparisons.</li>
-            <li>Ran customer PoCs and demo environments (NGFW, SASE, ADC) from defining success criteria to the validation report, turning evaluations into signed engagements.</li>
-            <li>Delivered <strong>25+</strong> adoption strategies and architecture workshops on Cisco Security Cloud Control, FTD and FMC, and fed field insights back to Cisco product engineering.</li>
-          </ul>
+          <span class="eyebrow reveal">What I do</span>
+          <h2 class="sec-title reveal d1">The full arc, <span class="serif">from whiteboard to war room.</span></h2>
         </div>
-      </article>
-
-      <article class="job">
-        <div class="when">Jul 2019 — Oct 2022</div>
-        <div>
-          <h3>NICE Interactive Solutions India Pvt. Ltd.</h3>
-          <div class="title">Network &amp; Security Engineer</div>
-          <div class="chips env"><span class="chip">Palo Alto</span><span class="chip">Check Point</span><span class="chip">Cisco Umbrella</span><span class="chip">VMware</span><span class="chip">AWS</span><span class="chip">SolarWinds</span><span class="chip">ServiceNow</span><span class="chip">IDS/IPS</span><span class="chip">SIEM</span></div>
-          <ul>
-            <li>Led a SASE migration for <strong>2,000 users</strong>, deploying Cisco Umbrella (SWG, malware protection, granular access control) to replace legacy VPN infrastructure.</li>
-            <li>Engineered and automated threat-prevention policies on Palo Alto NGFW and Check Point R80+, blocking <strong>1,000+</strong> high-risk threats each month.</li>
-            <li>Improved proactive fault-detection time by <strong>40%</strong> by automating SolarWinds monitoring for 500+ assets in a hybrid data center.</li>
-            <li>Raised first-time implementation success from 82% to <strong>92%</strong> by leading change validation across 150+ quarterly events.</li>
-            <li>Resolved <strong>500+</strong> critical incidents (network latency, link drops) using VMware and AWS diagnostics, restoring SLA compliance at a 2.5-hour average resolution time.</li>
+      </div>
+      <div class="pillars">
+        <article class="card spot pillar reveal">
+          <span class="p-idx">01</span>
+          <div class="p-icon"><svg><use href="#i-blueprint"/></svg></div>
+          <h3>Architect</h3>
+          <p>I turn business requirements into scoped, defensible security designs, and win the deal doing it.</p>
+          <ul class="ticks">
+            <li>Reference designs, bills of material &amp; licensing</li>
+            <li>RFP / RFI responses &amp; competitive positioning</li>
+            <li>PoCs from success criteria to signed engagement</li>
+            <li>TCO &amp; migration comparisons</li>
           </ul>
-        </div>
-      </article>
-
-      <article class="job">
-        <div class="when">Aug 2017 — Jun 2019</div>
-        <div>
-          <h3>Infosys Limited</h3>
-          <div class="title">Network Engineer, NOC</div>
-          <div class="chips env"><span class="chip">Cisco</span><span class="chip">F5</span><span class="chip">Riverbed</span><span class="chip">Netcool</span><span class="chip">SIAM</span><span class="chip">SD-WAN</span><span class="chip">Meraki</span><span class="chip">Telstra network</span></div>
-          <ul>
-            <li>Improved network MTTR by <strong>28%</strong> by analysing and resolving 800+ monthly alarms for a 2,000-node carrier-grade telecom network (Telstra account).</li>
-            <li>Maintained 98.5% service availability for 200+ enterprise clients across SD-WAN, IPMAN and Ethernet infrastructure.</li>
-            <li>Provided L2/L3 operational support for a 2,000-node network spanning 70+ sites.</li>
+        </article>
+        <article class="card spot pillar reveal d1">
+          <span class="p-idx">02</span>
+          <div class="p-icon"><svg><use href="#i-shield"/></svg></div>
+          <h3>Harden</h3>
+          <p>I build and lock down multi-vendor estates so they're resilient by design, not by luck.</p>
+          <ul class="ticks">
+            <li>Palo Alto, Cisco FTD, Check Point, FortiGate</li>
+            <li>SASE &amp; Zero Trust with Zscaler and Umbrella</li>
+            <li>F5 BIG-IP application delivery &amp; iRules</li>
+            <li>Policy audits &amp; vulnerability remediation</li>
           </ul>
-          <div class="badge">🏆 Infosys Rising Star Award: cut critical incident escalations by 35%</div>
-        </div>
-      </article>
-
-      <article class="job">
-        <div class="when">Jan 2014 — Jan 2017</div>
-        <div>
-          <h3>Jain Irrigation Systems Ltd., Jalgaon</h3>
-          <div class="title">IT Systems Administrator</div>
-          <div class="chips env"><span class="chip">Siebel CRM</span><span class="chip">IBM Tivoli Storage Manager</span><span class="chip">Trend Micro</span><span class="chip">Windows Server</span></div>
-          <ul>
-            <li>Administered <strong>1,250+ endpoints</strong> across 5 locations, managing Trend Micro antivirus and firewall infrastructure and supporting a 300-user Siebel CRM deployment.</li>
-            <li>Cut data restore time by <strong>75%</strong> by managing 20 TB of enterprise backups across 15 servers with TSM and tuning backup policies.</li>
+        </article>
+        <article class="card spot pillar reveal d2">
+          <span class="p-idx">03</span>
+          <div class="p-icon"><svg><use href="#i-bolt"/></svg></div>
+          <h3>Operate &amp; Automate</h3>
+          <p>I run 24×7 operations with discipline and automate away the toil.</p>
+          <ul class="ticks">
+            <li>AI-assisted SecOps &amp; threat hunting</li>
+            <li>ITIL change &amp; incident management</li>
+            <li>Python, Ansible, Terraform, n8n</li>
+            <li>SIEM: Splunk, IBM QRadar</li>
           </ul>
-        </div>
-      </article>
+        </article>
+      </div>
     </div>
   </section>
 
-  <section id="education">
+  <!-- ═════════ EXPERIENCE ═════════ -->
+  <section id="experience" style="padding-top:0">
     <div class="wrap">
-      <div class="sec-head"><span class="num">03</span><h2>Education &amp; development</h2></div>
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow reveal">Experience</span>
+          <h2 class="sec-title reveal d1">Twelve years, <span class="serif">four chapters.</span></h2>
+        </div>
+      </div>
+
+      <div class="xp reveal d1">
+        <div class="xp-tabs" role="tablist" aria-label="Employers">
+          <button class="xp-tab" role="tab" id="t-cap" aria-controls="p-cap" aria-selected="true"><span class="xp-co">Capgemini</span><span class="xp-yr">2022 — Present</span></button>
+          <button class="xp-tab" role="tab" id="t-nice" aria-controls="p-nice" aria-selected="false" tabindex="-1"><span class="xp-co">NICE</span><span class="xp-yr">2019 — 2022</span></button>
+          <button class="xp-tab" role="tab" id="t-infy" aria-controls="p-infy" aria-selected="false" tabindex="-1"><span class="xp-co">Infosys</span><span class="xp-yr">2017 — 2019</span></button>
+          <button class="xp-tab" role="tab" id="t-jain" aria-controls="p-jain" aria-selected="false" tabindex="-1"><span class="xp-co">Jain Irrigation</span><span class="xp-yr">2014 — 2017</span></button>
+        </div>
+
+        <div class="xp-panels">
+          <div class="xp-panel" role="tabpanel" id="p-cap" aria-labelledby="t-cap" tabindex="0">
+            <div class="xp-head">
+              <div><h3>Capgemini Technology Services India Ltd.</h3><div class="xp-role">Senior Security Technical Lead &amp; Pre-Sales Solution Architect</div></div>
+              <span class="xp-when">Oct 2022 — Present</span>
+            </div>
+            <div class="xp-group">
+              <h4>Architecture &amp; engineering</h4>
+              <ul class="xp-list">
+                <li>Architected a redundant, high-availability security fabric across <strong>8 global data centers</strong> with <strong>99.9% uptime</strong>, using active/passive HA clusters (Palo Alto, Cisco FTD) that fail over in under 30 seconds.</li>
+                <li>Cut policy deployment time by <strong>45%</strong> with a hybrid-cloud security solution (Cisco Security Cloud Control, Zero Trust) that connects AWS and on-prem through automated policy orchestration.</li>
+                <li>Improved application response times by <strong>35%</strong> and kept 99.9% availability for 40+ business-critical apps using F5 BIG-IP (LTM/GTM) with custom iRules.</li>
+                <li>Led a SASE transformation for <strong>1,000+ remote users</strong>, replacing legacy VPNs with Cisco Umbrella (SWG, cloud-delivered firewall) at 99.5% availability.</li>
+                <li>Remediated <strong>40% of critical vulnerabilities</strong> across a 500+ device multi-vendor firewall estate through a hardening program and systematic policy audit.</li>
+              </ul>
+            </div>
+            <div class="xp-group">
+              <h4>Operations &amp; automation</h4>
+              <ul class="xp-list">
+                <li>Cut L2 SOC manual threat-investigation effort by <strong>40%</strong> with an AI-driven SecOps workflow (Python, Cisco AI) for automated anomaly detection and threat hunting.</li>
+                <li>Brought security-incident MTTR down from <strong>4 hours to 90 minutes</strong> through ITIL-aligned change and incident management, with a 98% first-pass success rate across 200+ annual changes.</li>
+              </ul>
+            </div>
+            <div class="xp-group">
+              <h4>Pre-sales &amp; advisory</h4>
+              <ul class="xp-list">
+                <li>Acted as solution architect for <strong>15+ enterprise accounts</strong>, including a Tier-1 global investment bank, producing reference designs, BoMs and licensing models. Contributed to <strong>30% client retention</strong> and ARR expansion.</li>
+                <li>Wrote technical responses to enterprise RFPs and RFIs, led competitive positioning, and turned requirements into scoped architectures with TCO and migration comparisons.</li>
+                <li>Ran customer PoCs and demo environments (NGFW, SASE, ADC) from success criteria to validation report, turning evaluations into signed engagements.</li>
+                <li>Delivered <strong>25+</strong> adoption strategies and architecture workshops on Cisco Security Cloud Control, FTD and FMC, and fed field insights back to Cisco product engineering.</li>
+              </ul>
+            </div>
+            <div class="xp-env">
+              <h4>Environment</h4>
+              <div class="chips"><span class="chip">Cisco FTD / FMC / ASA</span><span class="chip">Palo Alto</span><span class="chip">Check Point</span><span class="chip">FortiGate</span><span class="chip">F5 LTM · GTM · APM</span><span class="chip">Cisco Security Cloud Control</span><span class="chip">AWS</span><span class="chip">VMware</span><span class="chip">Zscaler</span><span class="chip">Cisco Umbrella</span><span class="chip">ServiceNow</span><span class="chip">Terraform</span><span class="chip">Python</span></div>
+            </div>
+          </div>
+
+          <div class="xp-panel" role="tabpanel" id="p-nice" aria-labelledby="t-nice" tabindex="0" hidden>
+            <div class="xp-head">
+              <div><h3>NICE Interactive Solutions India Pvt. Ltd.</h3><div class="xp-role">Network &amp; Security Engineer</div></div>
+              <span class="xp-when">Jul 2019 — Oct 2022</span>
+            </div>
+            <div class="xp-group">
+              <ul class="xp-list">
+                <li>Led a SASE migration for <strong>2,000 users</strong>, deploying Cisco Umbrella (SWG, malware protection, granular access control) to replace legacy VPN infrastructure.</li>
+                <li>Engineered and automated threat-prevention policies on Palo Alto NGFW and Check Point R80+, blocking <strong>1,000+ high-risk threats</strong> every month.</li>
+                <li>Improved proactive fault-detection time by <strong>40%</strong> by automating SolarWinds monitoring for 500+ assets in a hybrid data center.</li>
+                <li>Raised first-time implementation success from <strong>82% to 92%</strong> by leading change validation across 150+ quarterly events.</li>
+                <li>Resolved <strong>500+ critical incidents</strong> (latency, link drops) using VMware and AWS diagnostics, restoring SLA compliance at a 2.5-hour average resolution time.</li>
+              </ul>
+            </div>
+            <div class="xp-env">
+              <h4>Environment</h4>
+              <div class="chips"><span class="chip">Palo Alto</span><span class="chip">Check Point</span><span class="chip">Cisco Umbrella</span><span class="chip">VMware</span><span class="chip">AWS</span><span class="chip">SolarWinds</span><span class="chip">ServiceNow</span><span class="chip">IDS / IPS</span><span class="chip">SIEM</span></div>
+            </div>
+          </div>
+
+          <div class="xp-panel" role="tabpanel" id="p-infy" aria-labelledby="t-infy" tabindex="0" hidden>
+            <div class="xp-head">
+              <div><h3>Infosys Limited</h3><div class="xp-role">Network Engineer, NOC</div></div>
+              <span class="xp-when">Aug 2017 — Jun 2019</span>
+            </div>
+            <div class="xp-group">
+              <ul class="xp-list">
+                <li>Improved network MTTR by <strong>28%</strong> by analysing and resolving 800+ monthly alarms on a 2,000-node carrier-grade telecom network (Telstra account).</li>
+                <li>Maintained <strong>98.5% service availability</strong> for 200+ enterprise clients across SD-WAN, IPMAN and Ethernet infrastructure.</li>
+                <li>Provided L2/L3 operational support for a <strong>2,000-node network</strong> spanning 70+ sites.</li>
+              </ul>
+            </div>
+            <div class="award"><svg><use href="#i-award"/></svg><span><strong>Infosys Rising Star Award</strong>: cut critical incident escalations by 35% through cross-functional collaboration and proactive root-cause analysis.</span></div>
+            <div class="xp-env">
+              <h4>Environment</h4>
+              <div class="chips"><span class="chip">Cisco</span><span class="chip">F5</span><span class="chip">Riverbed</span><span class="chip">Netcool</span><span class="chip">SIAM</span><span class="chip">SD-WAN</span><span class="chip">Meraki</span><span class="chip">Telstra network</span></div>
+            </div>
+          </div>
+
+          <div class="xp-panel" role="tabpanel" id="p-jain" aria-labelledby="t-jain" tabindex="0" hidden>
+            <div class="xp-head">
+              <div><h3>Jain Irrigation Systems Ltd., Jalgaon</h3><div class="xp-role">IT Systems Administrator</div></div>
+              <span class="xp-when">Jan 2014 — Jan 2017</span>
+            </div>
+            <div class="xp-group">
+              <ul class="xp-list">
+                <li>Administered <strong>1,250+ endpoints</strong> across 5 locations, managing Trend Micro antivirus and firewall infrastructure and supporting the full lifecycle of a 300-user Siebel CRM deployment.</li>
+                <li>Cut data restore time by <strong>75%</strong> by managing 20 TB of enterprise backups across 15 servers with TSM and tuning backup policies.</li>
+              </ul>
+            </div>
+            <div class="xp-env">
+              <h4>Environment</h4>
+              <div class="chips"><span class="chip">Siebel CRM</span><span class="chip">IBM Tivoli Storage Manager</span><span class="chip">Trend Micro</span><span class="chip">Windows Server</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═════════ TOOLKIT ═════════ -->
+  <section id="toolkit" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow reveal">Toolkit</span>
+          <h2 class="sec-title reveal d1">Multi-vendor <span class="serif">by default.</span></h2>
+        </div>
+        <p class="sec-lede reveal d2">No single-vendor bias. I pick the right tool for the threat model, the budget and the team that will run it.</p>
+      </div>
+      <div class="toolkit">
+        <div class="tk-row reveal"><h3><span class="mono">01</span>Firewall &amp; Security</h3><div class="chips"><span class="chip">Palo Alto NGFW</span><span class="chip">Panorama</span><span class="chip">Cisco FTD</span><span class="chip">FMC</span><span class="chip">ASA</span><span class="chip">Check Point R80+</span><span class="chip">FortiGate</span><span class="chip">IPS / IDS</span><span class="chip">Malware protection</span></div></div>
+        <div class="tk-row reveal"><h3><span class="mono">02</span>SASE &amp; Zero Trust</h3><div class="chips"><span class="chip">Zscaler</span><span class="chip">Cisco Umbrella</span><span class="chip">Zero Trust architecture</span><span class="chip">SASE design &amp; migration</span></div></div>
+        <div class="tk-row reveal"><h3><span class="mono">03</span>Application Delivery</h3><div class="chips"><span class="chip">F5 BIG-IP LTM</span><span class="chip">GTM / GSLB</span><span class="chip">APM</span><span class="chip">iRules</span><span class="chip">Citrix ADC</span><span class="chip">HAProxy</span><span class="chip">NGINX</span></div></div>
+        <div class="tk-row reveal"><h3><span class="mono">04</span>Cloud &amp; Automation</h3><div class="chips"><span class="chip">AWS</span><span class="chip">VMware</span><span class="chip">Python</span><span class="chip">Ansible</span><span class="chip">Terraform</span><span class="chip">n8n</span></div></div>
+        <div class="tk-row reveal"><h3><span class="mono">05</span>SecOps</h3><div class="chips"><span class="chip">IBM QRadar</span><span class="chip">Splunk</span><span class="chip">AI-assisted SecOps</span><span class="chip">Incident response &amp; RCA</span><span class="chip">TACACS+</span><span class="chip">RADIUS</span><span class="chip">MFA</span></div></div>
+        <div class="tk-row reveal"><h3><span class="mono">06</span>Networking</h3><div class="chips"><span class="chip">MPLS</span><span class="chip">BGP</span><span class="chip">OSPF</span><span class="chip">VLANs</span><span class="chip">STP</span><span class="chip">SD-WAN</span><span class="chip">IPsec VPN</span><span class="chip">SSL/TLS VPN</span></div></div>
+        <div class="tk-row reveal"><h3><span class="mono">07</span>Observability &amp; ITSM</h3><div class="chips"><span class="chip">SolarWinds</span><span class="chip">Netcool</span><span class="chip">Wireshark</span><span class="chip">ServiceNow</span><span class="chip">ITIL</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═════════ EDUCATION ═════════ -->
+  <section id="education" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow reveal">Education</span>
+          <h2 class="sec-title reveal d1">Always <span class="serif">learning.</span></h2>
+        </div>
+      </div>
       <div class="edu">
-        <div class="card"><h3>MBA, Systems &amp; IT</h3><p>North Maharashtra University</p></div>
-        <div class="card"><h3>B.E., Computer Engineering</h3><p>North Maharashtra University</p></div>
-        <div class="card"><h3>Diploma, Computer Engineering</h3><p>Maharashtra State Board of Technical Education</p></div>
-        <div class="card"><h3>Continuing development</h3><p>CISSP (in progress) · AI for cybersecurity &amp; SecOps · Automation &amp; scripting · Advanced security architecture</p></div>
+        <div class="card spot hl reveal"><span class="edu-tag"><span class="dot"></span>In progress</span><h3>CISSP</h3><p>Plus ongoing study in AI for cybersecurity &amp; SecOps, automation and advanced security architecture.</p></div>
+        <div class="card spot reveal d1"><span class="edu-tag">Postgraduate</span><h3>MBA, Systems &amp; IT</h3><p>North Maharashtra University</p></div>
+        <div class="card spot reveal d2"><span class="edu-tag">Undergraduate</span><h3>B.E., Computer Engineering</h3><p>North Maharashtra University</p></div>
+        <div class="card spot reveal d3"><span class="edu-tag">Diploma</span><h3>Computer Engineering</h3><p>Maharashtra State Board of Technical Education</p></div>
       </div>
     </div>
   </section>
 
-  <section id="contact">
+  <!-- ═════════ CONTACT ═════════ -->
+  <section class="contact" id="contact">
     <div class="wrap">
-      <div class="contact">
-        <div class="eyebrow">// let's talk</div>
-        <h2>Securing something critical?</h2>
-        <p>I'm open to conversations about security architecture, SASE / Zero Trust transformation, firewall estates and pre-sales engagements.</p>
-        <div class="cta" style="justify-content:center">
-          <a class="btn primary" href="mailto:vishaltupe21@gmail.com">✉ vishaltupe21@gmail.com</a>
+      <div class="card contact-card reveal">
+        <span class="eyebrow">Contact</span>
+        <h2>Let's secure what <span class="serif">matters.</span></h2>
+        <p>Open to conversations about security architecture, SASE and Zero Trust transformation, firewall estates and pre-sales engagements.</p>
+        <div class="email-big">
+          <a href="#" id="emailLink" data-email>vishaltupe21@gmail.com</a>
+          <button class="copy" data-copy><svg><use href="#i-copy"/></svg>Copy</button>
+        </div>
+        <div class="contact-meta">
+          <span><svg width="14" height="14"><use href="#i-pin"/></svg>Pune, India</span>
+          <span><svg width="14" height="14"><use href="#i-clock"/></svg><span id="localTime">--:--</span>&nbsp;IST</span>
         </div>
       </div>
     </div>
   </section>
 </main>
 
-<footer>© <span id="yr"></span> Vishal Tupe · Pune, India</footer>
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="yr">2026</span> Vishal Tupe</span>
+    <span>Hand-built in HTML &amp; CSS · Press <kbd id="kbdHint2">⌘K</kbd> to navigate</span>
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"><svg><use href="#i-check"/></svg><span id="toastMsg">Copied</span></div>
+
+<div class="cmdk" id="cmdk" role="dialog" aria-modal="true" aria-label="Command menu">
+  <div class="cmdk-box">
+    <div class="cmdk-in"><svg><use href="#i-search"/></svg><input id="cmdkInput" type="text" placeholder="Type a command or search…" autocomplete="off" spellcheck="false" aria-controls="cmdkList"></div>
+    <ul class="cmdk-list" id="cmdkList" role="listbox"></ul>
+    <div class="cmdk-foot"><span><kbd>↑</kbd><kbd>↓</kbd> navigate</span><span><kbd>↵</kbd> select</span><span><kbd>esc</kbd> close</span></div>
+  </div>
+</div>
 
 <script>
-document.getElementById('yr').textContent = new Date().getFullYear();
 (function(){
-  var root = document.documentElement, btn = document.getElementById('themeBtn');
-  try { var t = localStorage.getItem('theme'); if (t) root.setAttribute('data-theme', t); } catch(e){}
-  btn.addEventListener('click', function(){
-    var cur = root.getAttribute('data-theme') ||
-      (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-    var next = cur === 'dark' ? 'light' : 'dark';
+  var root = document.documentElement;
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var isMac = /Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent);
+  if (!isMac) { ['kbdHint','kbdHint2'].forEach(function(id){ var k=document.getElementById(id); if(k) k.textContent='Ctrl K'; }); }
+
+  /* contact address: single source of truth is the link text */
+  var EMAIL = document.getElementById('emailLink').textContent.trim();
+  document.getElementById('emailLink').href = 'mailto:' + EMAIL;
+
+  /* year + IST clock */
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  var fmt = new Intl.DateTimeFormat('en-IN',{timeZone:'Asia/Kolkata',hour:'2-digit',minute:'2-digit',hour12:false});
+  function tick(){ var t = fmt.format(new Date()); document.getElementById('localTime').textContent = t; document.getElementById('heroTime').textContent = t + ' IST in Pune'; }
+  tick(); setInterval(tick, 15000);
+
+  /* theme */
+  function currentTheme(){ return root.getAttribute('data-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); }
+  function toggleTheme(){
+    var next = currentTheme() === 'dark' ? 'light' : 'dark';
     root.setAttribute('data-theme', next);
     try { localStorage.setItem('theme', next); } catch(e){}
+    if (window.__net) window.__net.recolor();
+  }
+  document.getElementById('themeBtn').addEventListener('click', toggleTheme);
+
+  /* nav state */
+  var nav = document.getElementById('nav');
+  var links = [].slice.call(document.querySelectorAll('.nav-links a'));
+  function onScroll(){ nav.classList.toggle('scrolled', scrollY > 10); }
+  addEventListener('scroll', onScroll, {passive:true}); onScroll();
+  var secObs = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if (e.isIntersecting){ links.forEach(function(a){ a.classList.toggle('active', a.getAttribute('href') === '#'+e.target.id); }); } });
+  }, {rootMargin:'-45% 0px -50% 0px'});
+  ['top','impact','work','experience','toolkit','education','contact'].forEach(function(id){ var s=document.getElementById(id); if(s) secObs.observe(s); });
+
+  /* reveal + counters */
+  function countUp(el){
+    var end = +el.dataset.count, sep = el.dataset.sep, dur = 1400, t0 = null;
+    function f(n){ return sep ? n.toLocaleString('en-US') : String(n); }
+    if (reduce){ el.textContent = f(end); return; }
+    el.textContent = f(0);
+    function step(ts){ if(!t0) t0 = ts; var p = Math.min((ts - t0)/dur, 1); var e = 1 - Math.pow(1-p, 4); el.textContent = f(Math.round(end*e)); if (p < 1) requestAnimationFrame(step); }
+    requestAnimationFrame(step);
+  }
+  var revObs = new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if (!e.isIntersecting) return;
+      e.target.classList.add('in');
+      e.target.querySelectorAll('[data-count]').forEach(countUp);
+      revObs.unobserve(e.target);
+    });
+  }, {threshold:.15, rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.reveal').forEach(function(el){ revObs.observe(el); });
+
+  /* card spotlight */
+  document.querySelectorAll('.spot').forEach(function(c){
+    c.addEventListener('pointermove', function(e){ var r = c.getBoundingClientRect(); c.style.setProperty('--mx', (e.clientX - r.left)+'px'); c.style.setProperty('--my', (e.clientY - r.top)+'px'); });
   });
+
+  /* experience tabs */
+  var tabs = [].slice.call(document.querySelectorAll('.xp-tab'));
+  function selectTab(tab, focus){
+    tabs.forEach(function(t){
+      var on = t === tab;
+      t.setAttribute('aria-selected', on); t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+    });
+    if (focus) tab.focus();
+  }
+  tabs.forEach(function(t, i){
+    t.addEventListener('click', function(){ selectTab(t); });
+    t.addEventListener('keydown', function(e){
+      var k = e.key, n = null;
+      if (k === 'ArrowDown' || k === 'ArrowRight') n = tabs[(i+1)%tabs.length];
+      if (k === 'ArrowUp' || k === 'ArrowLeft') n = tabs[(i-1+tabs.length)%tabs.length];
+      if (k === 'Home') n = tabs[0]; if (k === 'End') n = tabs[tabs.length-1];
+      if (n){ e.preventDefault(); selectTab(n, true); }
+    });
+  });
+
+  /* copy + toast */
+  var toast = document.getElementById('toast'), toastTimer;
+  function showToast(msg){ document.getElementById('toastMsg').textContent = msg; toast.classList.add('show'); clearTimeout(toastTimer); toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000); }
+  function copyEmail(){
+    function done(){ showToast('Email copied to clipboard'); }
+    function fallback(){ var ta = document.createElement('textarea'); ta.value = EMAIL; ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select(); try{ document.execCommand('copy'); done(); }catch(e){} ta.remove(); }
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(EMAIL).then(done, fallback); else fallback();
+  }
+  document.querySelectorAll('[data-copy]').forEach(function(b){ b.addEventListener('click', copyEmail); });
+
+  /* command palette */
+  function go(id){ return function(){ var el = document.getElementById(id); if (el) el.scrollIntoView({behavior: reduce ? 'auto' : 'smooth'}); }; }
+  var cmds = [
+    {sec:'Navigate', label:'Home', icon:'i-hash', run:go('top')},
+    {sec:'Navigate', label:'Impact', icon:'i-hash', run:go('impact')},
+    {sec:'Navigate', label:'What I do', icon:'i-hash', run:go('work')},
+    {sec:'Navigate', label:'Experience', icon:'i-hash', run:go('experience')},
+    {sec:'Navigate', label:'Toolkit', icon:'i-hash', run:go('toolkit')},
+    {sec:'Navigate', label:'Education', icon:'i-hash', run:go('education')},
+    {sec:'Navigate', label:'Contact', icon:'i-hash', run:go('contact')},
+    {sec:'Actions', label:'Copy email address', icon:'i-copy', run:copyEmail},
+    {sec:'Actions', label:'Send an email', icon:'i-mail', run:function(){ location.href = 'mailto:' + EMAIL; }},
+    {sec:'Actions', label:'Toggle light / dark theme', icon:'i-half', run:toggleTheme},
+    {sec:'Actions', label:'Back to top', icon:'i-up', run:go('top')}
+  ];
+  var cmdk = document.getElementById('cmdk'), input = document.getElementById('cmdkInput'), list = document.getElementById('cmdkList');
+  var shown = [], sel = 0, lastFocus = null;
+  function render(){
+    var q = input.value.trim().toLowerCase();
+    shown = cmds.filter(function(c){ return !q || c.label.toLowerCase().indexOf(q) > -1 || c.sec.toLowerCase().indexOf(q) > -1; });
+    if (sel >= shown.length) sel = 0;
+    var html = '', lastSec = '';
+    if (!shown.length) html = '<li class="cmdk-empty">No results</li>';
+    shown.forEach(function(c, i){
+      if (c.sec !== lastSec){ html += '<li class="cmdk-sec" role="presentation">'+c.sec+'</li>'; lastSec = c.sec; }
+      html += '<li class="cmdk-item'+(i===sel?' sel':'')+'" role="option" aria-selected="'+(i===sel)+'" data-i="'+i+'"><svg><use href="#'+c.icon+'"/></svg>'+c.label+(i===sel?'<kbd>↵</kbd>':'')+'</li>';
+    });
+    list.innerHTML = html;
+    var s = list.querySelector('.sel'); if (s) s.scrollIntoView({block:'nearest'});
+  }
+  function openK(){ lastFocus = document.activeElement; cmdk.classList.add('open'); input.value=''; sel=0; render(); setTimeout(function(){ input.focus(); }, 10); document.body.style.overflow='hidden'; }
+  function closeK(){ cmdk.classList.remove('open'); document.body.style.overflow=''; if (lastFocus) lastFocus.focus(); }
+  function runSel(i){ var c = shown[i]; if (!c) return; closeK(); setTimeout(c.run, 30); }
+  document.getElementById('cmdkBtn').addEventListener('click', openK);
+  input.addEventListener('input', function(){ sel = 0; render(); });
+  list.addEventListener('click', function(e){ var it = e.target.closest('.cmdk-item'); if (it) runSel(+it.dataset.i); });
+  list.addEventListener('mousemove', function(e){ var it = e.target.closest('.cmdk-item'); if (it && +it.dataset.i !== sel){ sel = +it.dataset.i; render(); } });
+  cmdk.addEventListener('click', function(e){ if (e.target === cmdk) closeK(); });
+  addEventListener('keydown', function(e){
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k'){ e.preventDefault(); cmdk.classList.contains('open') ? closeK() : openK(); return; }
+    if (!cmdk.classList.contains('open')) return;
+    if (e.key === 'Escape'){ e.preventDefault(); closeK(); }
+    else if (e.key === 'ArrowDown'){ e.preventDefault(); sel = (sel+1) % Math.max(shown.length,1); render(); }
+    else if (e.key === 'ArrowUp'){ e.preventDefault(); sel = (sel-1+shown.length) % Math.max(shown.length,1); render(); }
+    else if (e.key === 'Enter'){ e.preventDefault(); runSel(sel); }
+    else if (e.key === 'Tab'){ e.preventDefault(); input.focus(); }
+  });
+
+  /* hero network canvas: nodes, links and travelling packets */
+  var cv = document.getElementById('net'), ctx = cv.getContext('2d');
+  var W, H, DPR, nodes = [], packets = [], mouse = {x:-1e4, y:-1e4}, running = false, raf, col = {};
+  function readColors(){
+    var cs = getComputedStyle(root);
+    col.node = cs.getPropertyValue('--node').trim();
+    col.edge = cs.getPropertyValue('--edge').trim();
+    col.accent = cs.getPropertyValue('--accent').trim();
+  }
+  function resize(){
+    var r = cv.getBoundingClientRect(); DPR = Math.min(devicePixelRatio || 1, 2);
+    W = r.width; H = r.height; cv.width = W*DPR; cv.height = H*DPR; ctx.setTransform(DPR,0,0,DPR,0,0);
+    var n = Math.min(Math.round(W*H/15000), 95);
+    nodes = []; for (var i=0;i<n;i++) nodes.push({x:Math.random()*W, y:Math.random()*H, vx:(Math.random()-.5)*.22, vy:(Math.random()-.5)*.22, r:Math.random()*1.4+.8, hub:Math.random()<.08});
+    packets = [];
+    if (!running) draw();
+  }
+  var LINK = 150;
+  function draw(){
+    ctx.clearRect(0,0,W,H);
+    var i, j, a, b, dx, dy, d;
+    for (i=0;i<nodes.length;i++){
+      a = nodes[i];
+      if (running){ a.x += a.vx; a.y += a.vy; if (a.x<0||a.x>W) a.vx*=-1; if (a.y<0||a.y>H) a.vy*=-1; }
+      for (j=i+1;j<nodes.length;j++){
+        b = nodes[j]; dx = a.x-b.x; dy = a.y-b.y; d = dx*dx+dy*dy;
+        if (d < LINK*LINK){ d = Math.sqrt(d); ctx.strokeStyle = 'rgba('+col.edge+','+(0.13*(1-d/LINK)).toFixed(3)+')'; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(a.x,a.y); ctx.lineTo(b.x,b.y); ctx.stroke(); }
+      }
+      dx = a.x-mouse.x; dy = a.y-mouse.y; d = Math.sqrt(dx*dx+dy*dy);
+      if (d < 180){ ctx.strokeStyle = col.accent; ctx.globalAlpha = .35*(1-d/180); ctx.beginPath(); ctx.moveTo(a.x,a.y); ctx.lineTo(mouse.x,mouse.y); ctx.stroke(); ctx.globalAlpha = 1; }
+    }
+    for (i=0;i<nodes.length;i++){
+      a = nodes[i];
+      ctx.fillStyle = a.hub ? col.accent : col.node;
+      ctx.beginPath(); ctx.arc(a.x,a.y,a.hub?a.r+1.2:a.r,0,Math.PI*2); ctx.fill();
+      if (a.hub){ ctx.strokeStyle = col.accent; ctx.globalAlpha = .25; ctx.beginPath(); ctx.arc(a.x,a.y,a.r+6,0,Math.PI*2); ctx.stroke(); ctx.globalAlpha = 1; }
+    }
+    if (running){
+      if (packets.length < 14 && Math.random() < .08){
+        a = nodes[(Math.random()*nodes.length)|0];
+        var best = null, bd = 1e9;
+        for (j=0;j<nodes.length;j++){ b = nodes[j]; if (b===a) continue; dx=a.x-b.x; dy=a.y-b.y; d=dx*dx+dy*dy; if (d<LINK*LINK && d>900 && d<bd && Math.random()<.6){ bd=d; best=b; } }
+        if (best) packets.push({a:a, b:best, t:0, s:.008+Math.random()*.012});
+      }
+      for (i=packets.length-1;i>=0;i--){
+        var p = packets[i]; p.t += p.s; if (p.t >= 1){ packets.splice(i,1); continue; }
+        var x = p.a.x + (p.b.x-p.a.x)*p.t, y = p.a.y + (p.b.y-p.a.y)*p.t;
+        var g = ctx.createRadialGradient(x,y,0,x,y,7); g.addColorStop(0,col.accent); g.addColorStop(1,'transparent');
+        ctx.fillStyle = g; ctx.beginPath(); ctx.arc(x,y,7,0,Math.PI*2); ctx.fill();
+        ctx.fillStyle = col.accent; ctx.beginPath(); ctx.arc(x,y,1.6,0,Math.PI*2); ctx.fill();
+      }
+      raf = requestAnimationFrame(draw);
+    }
+  }
+  function start(){ if (running || reduce) return; running = true; raf = requestAnimationFrame(draw); }
+  function stop(){ running = false; cancelAnimationFrame(raf); }
+  readColors(); resize();
+  var rt; addEventListener('resize', function(){ clearTimeout(rt); rt = setTimeout(resize, 150); });
+  var hero = document.querySelector('.hero');
+  hero.addEventListener('pointermove', function(e){ var r = cv.getBoundingClientRect(); mouse.x = e.clientX - r.left; mouse.y = e.clientY - r.top; if (!running) draw(); });
+  hero.addEventListener('pointerleave', function(){ mouse.x = mouse.y = -1e4; if (!running) draw(); });
+  new IntersectionObserver(function(es){ es[0].isIntersecting && !document.hidden ? start() : stop(); }).observe(hero);
+  document.addEventListener('visibilitychange', function(){ document.hidden ? stop() : (hero.getBoundingClientRect().bottom > 0 && start()); });
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function(){ readColors(); if (!running) draw(); });
+  window.__net = { recolor: function(){ readColors(); if (!running) draw(); } };
 })();
 </script>
 </body>
